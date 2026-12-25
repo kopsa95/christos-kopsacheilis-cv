@@ -26,7 +26,13 @@ header>div{padding:20px 24px!important;flex-wrap:nowrap!important}
 header img{width:110px!important;height:110px!important}
 header h1{font-size:34px!important}
 header p{font-size:16px!important;margin-top:6px!important}
-main{padding:22px 24px!important;gap:24px!important}
+main{padding:16px 24px 0!important;gap:16px!important}
+.when{flex-basis:160px!important}
+main section>div{column-gap:20px!important}
+main li{max-width:none}
+.pair{flex-wrap:nowrap!important;gap:32px!important}
+.pair>section{flex-basis:0!important}
+.skills{grid-template-columns:1fr 1fr!important;gap:12px 32px!important}
 main h2{font-size:20px!important;margin-bottom:8px!important}
 main section>div{padding-top:8px!important;padding-bottom:10px!important}
 main section ul{gap:4px!important}
@@ -62,7 +68,7 @@ footer{display:none}
 
 <section>
 <h2 style="margin: 0 0 20px; font-size: 26px; line-height: 1.2; font-weight: 700; letter-spacing: -0.015em">Core skills</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 28px 40px">
+<div class="skills" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 28px 40px">
 <div><h3 style="margin: 0 0 8px; font-size: 18px; line-height: 1.35; font-weight: 600; color: #0b6b4f">Voice and IMS</h3>
 <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px">
 <li>VoLTE, VoNR, SMSoIP, emergency calling</li>
@@ -79,7 +85,13 @@ footer{display:none}
 <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px">
 <li>Java, Python, Matlab</li>
 <li>SQL, SOAP</li>
-<li>Applied mathematics, machine learning</li>
+<li>Machine learning</li>
+</ul></div>
+<div><h3 style="margin: 0 0 8px; font-size: 18px; line-height: 1.35; font-weight: 600; color: #0b6b4f">Mathematics</h3>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px">
+<li>Probability, statistics, stochastic processes</li>
+<li>Operational research, game theory</li>
+<li>Algorithm design and analysis</li>
 </ul></div>
 </div>
 </section>
@@ -87,7 +99,7 @@ footer{display:none}
 <section>
 <h2 style="margin: 0 0 8px; font-size: 26px; line-height: 1.2; font-weight: 700; letter-spacing: -0.015em">Experience</h2>
 <div style="display: flex; flex-wrap: wrap; gap: 4px 32px; padding: 24px 0; border-bottom: 1px solid #d7e1de">
-<div style="flex: 0 0 190px; color: #4a6168">Jan 2024 – present<br>Jul 2020 – Mar 2023</div>
+<div class="when" style="flex: 0 0 190px; color: #4a6168">Jan 2024 – present<br>Jul 2020 – Mar 2023</div>
 <div style="flex: 1 1 340px; min-width: 0"><h3 style="margin: 0; font-size: 20px; line-height: 1.35; font-weight: 600">IMS Integration Engineer</h3><div style="font-weight: 600; color: #0b6b4f">Ericsson</div><ul style="margin: 12px 0 0; padding-left: 20px; max-width: 66ch; display: flex; flex-direction: column; gap: 8px">
 <li><strong style="font-weight: 600">Voice services:</strong> Design, integrate and troubleshoot VoLTE services, including SMS over IP and emergency calling, and work on the VoNR rollout in IMS.</li>
 <li><strong style="font-weight: 600">Upgrades:</strong> Upgrade eight products across the voice core: CSCF, MTAS, SBG, BGF, HSS, UPG, AFG and DNS.</li>
@@ -97,15 +109,15 @@ footer{display:none}
 </ul></div>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 4px 32px; padding: 24px 0; border-bottom: 1px solid #d7e1de">
-<div style="flex: 0 0 190px; color: #4a6168">May 2023 – Feb 2024</div>
+<div class="when" style="flex: 0 0 190px; color: #4a6168">May 2023 – Feb 2024</div>
 <div style="flex: 1 1 340px; min-width: 0"><h3 style="margin: 0; font-size: 20px; line-height: 1.35; font-weight: 600">Military service</h3><div style="font-weight: 600; color: #0b6b4f">Hellenic Air Force</div><p style="margin: 8px 0 0; max-width: 60ch">Obligatory military service.</p></div>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 4px 32px; padding: 24px 0; border-bottom: 1px solid #d7e1de">
-<div style="flex: 0 0 190px; color: #4a6168">Oct 2019 – Jun 2020</div>
+<div class="when" style="flex: 0 0 190px; color: #4a6168">Oct 2019 – Jun 2020</div>
 <div style="flex: 1 1 340px; min-width: 0"><h3 style="margin: 0; font-size: 20px; line-height: 1.35; font-weight: 600">Cloud Application Support Engineer</h3><div style="font-weight: 600; color: #0b6b4f">Atos IT Solutions and Services</div><p style="margin: 8px 0 0; max-width: 60ch">Provided technical support for the VoIP solutions of large enterprises.</p></div>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 4px 32px; padding: 24px 0 0">
-<div style="flex: 0 0 190px; color: #4a6168">Apr 2018 – Sep 2019</div>
+<div class="when" style="flex: 0 0 190px; color: #4a6168">Apr 2018 – Sep 2019</div>
 <div style="flex: 1 1 340px; min-width: 0"><h3 style="margin: 0; font-size: 20px; line-height: 1.35; font-weight: 600">Intern, IT Support Technician</h3><div style="font-weight: 600; color: #0b6b4f">Atos IT Solutions and Services</div><p style="margin: 8px 0 0; max-width: 60ch">Worked in IT support, with training in telecommunications and Unix administration.</p></div>
 </div>
 </section>
@@ -141,16 +153,22 @@ footer{display:none}
 <section>
 <h2 style="margin: 0 0 8px; font-size: 26px; line-height: 1.2; font-weight: 700; letter-spacing: -0.015em">Education</h2>
 <div style="display: flex; flex-wrap: wrap; gap: 4px 32px; padding: 24px 0; border-bottom: 1px solid #d7e1de">
-<div style="flex: 0 0 190px; color: #4a6168">Nov 2019 – Jun 2021</div>
+<div class="when" style="flex: 0 0 190px; color: #4a6168">Nov 2019 – Jun 2021</div>
 <div style="flex: 1 1 340px; min-width: 0"><h3 style="margin: 0; font-size: 20px; line-height: 1.35; font-weight: 600">MSc, Digital Communications and Networks</h3><div style="font-weight: 600; color: #0b6b4f">University of Piraeus</div><p style="margin: 8px 0 0; max-width: 66ch">Thesis: <a href="https://doi.org/10.26267/unipi_dione/1014">Algorithms for Network Functions Coordination and Placement in Network Function Virtualization (NFV) Simulated Environment</a> (2021). Evaluated three algorithms, Random Schedule, Shortest Path and Load Balance, for coordinating and placing virtual network functions.</p></div>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 4px 32px; padding: 24px 0 0">
-<div style="flex: 0 0 190px; color: #4a6168">Jan 2014 – Sep 2019</div>
-<div style="flex: 1 1 340px; min-width: 0"><h3 style="margin: 0; font-size: 20px; line-height: 1.35; font-weight: 600">BSc, Mathematics</h3><div style="font-weight: 600; color: #0b6b4f">National and Kapodistrian University of Athens</div><p style="margin: 8px 0 0; max-width: 60ch">Specialization in Applied Mathematics</p></div>
+<div class="when" style="flex: 0 0 190px; color: #4a6168">Jan 2014 – Sep 2019</div>
+<div style="flex: 1 1 340px; min-width: 0"><h3 style="margin: 0; font-size: 20px; line-height: 1.35; font-weight: 600">BSc, Mathematics</h3><div style="font-weight: 600; color: #0b6b4f">National and Kapodistrian University of Athens</div><p style="margin: 8px 0 0; max-width: 60ch">Specialization in Applied Mathematics. Key courses:</p>
+<ul style="margin: 8px 0 0; padding-left: 20px; max-width: 66ch; display: flex; flex-direction: column; gap: 6px">
+<li><strong style="font-weight: 600">Analysis and equations:</strong> Calculus I, II, III; Real Analysis; Complex Analysis; Differential Equations; Partial Differential Equations; Methods of Applied Mathematics</li>
+<li><strong style="font-weight: 600">Algebra, geometry and foundations:</strong> Linear Algebra I, II; Basic Algebra; Computational Algebra; Number Theory; Analytic Geometry; Differential Geometry of Curves and Surfaces; Philosophy of Mathematics</li>
+<li><strong style="font-weight: 600">Probability and optimization:</strong> Theory of Probabilities I; Mathematical Statistics; Stochastic Processes; Operational Research; Game Theory</li>
+<li><strong style="font-weight: 600">Computing:</strong> Computer Science I (Matlab); Computer Science II (Java); Algorithm Design and Analysis; Theory of Computation</li>
+</ul></div>
 </div>
 </section>
 
-<div style="display: flex; flex-wrap: wrap; gap: 48px 64px">
+<div class="pair" style="display: flex; flex-wrap: wrap; gap: 48px 64px">
 <section style="flex: 1.4 1 360px; min-width: 0">
 <h2 style="margin: 0 0 20px; font-size: 26px; line-height: 1.2; font-weight: 700; letter-spacing: -0.015em">Certificates</h2>
 <div style="display: flex; flex-direction: column; gap: 16px">
