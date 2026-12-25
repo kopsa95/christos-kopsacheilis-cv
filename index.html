@@ -14,6 +14,10 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap">
 <style>
 body{margin:0}
+.hero img{position:relative;z-index:1}
+.herotext{background:rgba(7,11,16,.8);box-shadow:0 0 34px 26px rgba(7,11,16,.8);border-radius:20px}
+.hero a:focus-visible,.hero button:focus-visible{outline-color:#ffffff}
+.hero{background-image:linear-gradient(rgba(7,11,16,.22),rgba(7,11,16,.22)),url("images/header-mathematics.jpg")}
 .printonly{display:none}
 a{color:#0b6b4f}a:hover{color:#074734}
 a:focus-visible,button:focus-visible{outline:3px solid #0b6b4f;outline-offset:3px}
@@ -21,6 +25,10 @@ a:focus-visible,button:focus-visible{outline:3px solid #0b6b4f;outline-offset:3p
 @page{size:A4;margin:12mm}
 *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .noprint,.timeline{display:none!important}
+.herotext{background:none!important;box-shadow:none!important}
+.hero{background:#e9f1ee!important;color:#14262b!important}
+.hero p{color:#2f474d!important}
+.hero h1+p{color:#0b6b4f!important}
 body>div{font-size:15px!important;line-height:1.4!important}
 header>div{padding:20px 24px!important;flex-wrap:nowrap!important}
 header img{width:110px!important;height:110px!important}
@@ -47,13 +55,13 @@ footer{display:none}
 <body>
 <div style="background: #ffffff; color: #14262b; font-family: 'Instrument Sans', system-ui, sans-serif; font-size: 17px; line-height: 1.55">
 
-<header style="background: #e9f1ee">
+<header class="hero" style="background-color: #070b10; background-size: cover; background-position: center; color: #ffffff">
 <div style="max-width: 1040px; margin: 0 auto; padding: 72px 24px 64px; display: flex; flex-wrap: wrap; gap: 32px 48px; align-items: center">
 <img src="images/imresizer-1723113197305.png" alt="Portrait of Christos Kopsacheilis" style="width: 150px; height: 150px; border-radius: 20px; object-fit: cover; background: #ffffff; flex: none">
-<div style="flex: 1 1 320px; min-width: 0">
+<div class="herotext" style="flex: 1 1 320px; min-width: 0">
 <h1 style="margin: 0; font-size: clamp(36px, 5vw, 56px); line-height: 1.08; font-weight: 700; letter-spacing: -0.025em">Christos Kopsacheilis</h1>
-<p style="margin: 10px 0 0; font-size: 24px; line-height: 1.35; font-weight: 600; color: #0b6b4f">Mathematician and Software Engineer</p>
-<p style="margin: 14px 0 0; font-size: 21px; line-height: 1.45; max-width: 36em; color: #2f474d">More than five years at Ericsson integrating, upgrading and troubleshooting IMS networks for VoLTE and VoNR. I combine voice core expertise with OpenStack, Kubernetes and GitLab automation.</p>
+<p style="margin: 10px 0 0; font-size: 24px; line-height: 1.35; font-weight: 600; color: #86e3c3">Mathematician and Software Engineer</p>
+<p style="margin: 14px 0 0; font-size: 21px; line-height: 1.45; max-width: 36em; color: #eef4f2">More than five years at Ericsson integrating, upgrading and troubleshooting IMS networks for VoLTE and VoNR. I combine voice core expertise with OpenStack, Kubernetes and GitLab automation.</p>
 <p class="printonly" style="margin: 8px 0 0">christoskopsachilis [at] protonmail [dot] com<br>linkedin.com/in/christos-kopsacheilis-6b9309143</p>
 <div class="noprint" style="margin-top: 26px; display: flex; flex-wrap: wrap; gap: 12px">
 <a href="#contact" class="mail" style="display: inline-flex; align-items: center; min-height: 46px; padding: 0 20px; border-radius: 10px; background: #0b6b4f; color: #ffffff; font-weight: 600; text-decoration: none">Email me</a>
