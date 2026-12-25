@@ -16,6 +16,8 @@
 body{margin:0;background:var(--bg)}
 :root{--bg:#ffffff;--text:#14262b;--muted:#4a6168;--accent:#0b6b4f;--hover:#074734;--line:#d7e1de;--track:#f3f6f5;--study:#c9ddd6;--atos:#14262b;--eric:#0b6b4f;--serv:#8fa5ab;--foot:#14262b;color-scheme:light}
 html.dark{--bg:#0f171a;--text:#e6eeec;--muted:#a3b5b8;--accent:#7fdcbc;--hover:#b4f0dc;--line:#2a3a3f;--track:#18242a;--study:#2b5148;--atos:#456270;--eric:#0b6b4f;--serv:#6f878e;--foot:#070b10;color-scheme:dark}
+.sun,html.dark .moon{display:none}
+html.dark .sun{display:block}
 .hero img{position:relative;z-index:1}
 .herotext{background:rgba(7,11,16,.8);box-shadow:0 0 34px 26px rgba(7,11,16,.8);border-radius:20px}
 .hero a:focus-visible,.hero button:focus-visible{outline-color:#ffffff}
@@ -71,7 +73,7 @@ footer{display:none}
 <a href="#contact" class="mail" style="display: inline-flex; align-items: center; min-height: 46px; padding: 0 20px; border-radius: 10px; background: #0b6b4f; color: #ffffff; font-weight: 600; text-decoration: none">Email me</a>
 <a href="https://www.linkedin.com/in/christos-kopsacheilis-6b9309143/" style="display: inline-flex; align-items: center; min-height: 46px; padding: 0 20px; border-radius: 10px; background: #ffffff; color: #14262b; font-weight: 600; text-decoration: none">LinkedIn</a>
 <button type="button" onclick="window.print()" style="min-height: 46px; padding: 0 20px; border: 0; border-radius: 10px; background: #ffffff; color: #14262b; font: inherit; font-weight: 600; cursor: pointer">Save as PDF</button>
-<button type="button" id="mode" style="min-height: 46px; padding: 0 20px; border: 1px solid rgba(255,255,255,.55); border-radius: 10px; background: rgba(7,11,16,.6); color: #ffffff; font: inherit; font-weight: 600; cursor: pointer">Dark mode</button>
+<button type="button" id="mode" style="display: inline-flex; align-items: center; gap: 9px; min-height: 46px; padding: 0 20px; border: 1px solid rgba(255,255,255,.55); border-radius: 10px; background: rgba(7,11,16,.6); color: #ffffff; font: inherit; font-weight: 600; cursor: pointer"><svg class="moon" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.2A8.5 8.5 0 1 1 9.8 3.5a6.8 6.8 0 0 0 10.7 10.7z"></path></svg><svg class="sun" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.5 1.5M17.2 17.2l1.5 1.5M5.3 18.7l1.5-1.5M17.2 6.8l1.5-1.5"></path></svg><span>Dark mode</span></button>
 </div>
 </div>
 </div>
@@ -206,7 +208,7 @@ footer{display:none}
 <script>
 (function(){
 var root=document.documentElement,b=document.getElementById('mode');
-function label(){b.textContent=root.classList.contains('dark')?'Light mode':'Dark mode';}
+function label(){b.querySelector('span').textContent=root.classList.contains('dark')?'Light mode':'Dark mode';}
 b.addEventListener('click',function(){
 var dark=root.classList.toggle('dark');label();
 try{localStorage.setItem('cv-mode',dark?'dark':'light');}catch(e){}
